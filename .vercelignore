@@ -1,0 +1,11 @@
+# Files and folders to ignore during Vercel deployment
+# (These are already in .gitignore, but listed here for clarity)
+
+node_modules
+.next
+.env*.local
+*.log
+.DS_Store
+*.pem
+coverage
+.nyc_output
